@@ -1,0 +1,8 @@
+{
+  "total_rows_processed": 2500000,
+  "accuracy": 0.9990,
+  "precision": 0.9980,
+  "recall": 1.0000,
+  "roc_auc": 0.9998,
+  "f1_score": 0.9990
+}

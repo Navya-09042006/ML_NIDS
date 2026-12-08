@@ -1,0 +1,35 @@
+# Python virtual environment
+capstone/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Large datasets
+cicids_data/
+data/
+data_mock/
+
+# Large generated files
+ml_core/processed_data.csv
+ml_core/live_stream_demo.csv
+archive (1).zip
+
+# Installer
+pandoc-3.10.2-windows-x86_64.msi
+
+# Environment variables
+.env
+.env.*
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -15,7 +15,7 @@
 **ML-NIDS (Machine Learning-based Network Intrusion Detection System)** is an ultra-fast, highly accurate cybersecurity system that monitors raw network traffic and detects cyberattacks instantly. 
 
 Powered by a highly optimized **Stacking Ensemble Architecture** (combining XGBoost, Random Forest, and Logistic Regression), ML-NIDS autonomously predicts whether a network packet is Benign or Malicious in milliseconds. It was trained on 2.5 Million rows of the standard CICIDS2017 dataset and aggressively pruned down to only the **40 most critical network features**, allowing it to achieve an incredible **99.90% Accuracy** on unseen data while running fast enough to be deployed directly into enterprise firewalls.
-
+DEMO LINK:  https://drive.google.com/file/d/12JDbD_CT08eDMq13_mKj61cRgwstONAP/view?usp=sharing
 ## 🚀 Key Features
 
 *   🧠 **Auto-XAI (Explainable AI):** We don't believe in "black box" algorithms. When ML-NIDS intercepts a threat, it generates a real-time **SHAP (SHapley Additive exPlanations)** visualization. Security analysts can instantly see the exact mathematical feature (e.g., *Forward Packet Length Max*) that triggered the firewall.
